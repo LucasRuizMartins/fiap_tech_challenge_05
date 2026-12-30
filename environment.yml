@@ -1,0 +1,23 @@
+name: challenge_05
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - typer
+  - loguru
+  - tqdm
+  - ipython
+  - ipykernel
+  - jupyterlab
+  - matplotlib
+  - notebook
+  - numpy
+  - openpyxl
+  - pandas
+  - scikit-learn
+  - seaborn
+  - ruff
+  - pip:
+    - python-dotenv
+    - -e .
